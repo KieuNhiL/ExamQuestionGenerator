@@ -9,8 +9,6 @@
 
 using namespace std;
 
-
-
 class QuestionParser {
 private:
     ParsingBehavior* parsingBehavior;
@@ -19,6 +17,7 @@ private:
     bool isObjectiveLine(const string& line) const;
     bool isQuestionLine(const string& line) const;
     bool isAnswerLine(const string& line) const;
+    bool isChoiceLine(const string& line) const;
     bool isTrueFalseQuestion(const vector<string>& lines) const;
 
 public:
@@ -27,7 +26,6 @@ public:
 
     void setParsingBehavior(ParsingBehavior* parsingBehavior);
     ParsingBehavior* getParsingBehavior() const;
-
 
     LineType classify(const string& line) const;
     QuestionData parseQuestion(const vector<string>& lines) const;

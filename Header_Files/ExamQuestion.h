@@ -25,7 +25,7 @@ public:
     string getPrompt() const;
     string getAnswer() const;
 
-    virtual string toLatex() const = 0;
+    virtual string toLatex() const = 0; // maybe i want this as a strategy.. in the future
 };
 
 #endif
